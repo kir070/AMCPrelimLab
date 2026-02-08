@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "822621114551",
+    "project_id": "ai-chat-app-244da",
+    "storage_bucket": "ai-chat-app-244da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822621114551:android:3c9c76b13d013a705e7d32",
+        "android_client_info": {
+          "package_name": "com.example.chat_ui_lab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyCqn4hsC9Ew1d459EeS161iQfUwRx3N0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
